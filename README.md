@@ -1,11 +1,19 @@
-# Sangramjeet Kumar · Portfolio
+# Sangramjeet Kumar
 
-Run `npm run dev` with Node.js 18 or later and open [the local preview](http://127.0.0.1:4173). No install step or build is needed.
+Software engineering portfolio covering real-time applications, concurrent backend systems, and AI workflows. It brings together selected projects, internship experience at FlyRank AI and IIT Jammu, and my resume.
 
-The 3D scenes play automatically on the regular URL. Rendering stops while the tab is hidden and resumes when it becomes visible.
+[sangramjeet.dev](https://sangramjeet.dev) · [Resume PDF](assets/Sangramjeet_Kumar_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/sangramjeet-kumar/)
 
-- `profile.js` contains the project links, descriptions, and skill groups.
-- `index.html` contains the introduction, Experience, Resume, and contact links.
-- `scenes.js` handles the scroll timeline. The models live in `models.js`, `projects.js` and `badges.js`, with shared geometry in `shapes.js`. The site uses Three.js under the MIT license in `vendor/`.
+## Selected projects
 
-For a public site, publish `index.html`, `styles.css`, the root `.js` files, `vendor/`, and `assets/` with a static host. Section links are `#skills`, `#projects`, `#experience`, and `#resume`.
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [PrivyChat](https://github.com/Sangramjeet-Kumar/Private-Chat-App-Supabase-NextJS) | Private messaging with chat requests, live presence, and an offline outbox that retries on reconnect. | TypeScript, Next.js, Supabase |
+| [Mesh Settlement](https://github.com/Sangramjeet-Kumar/Mesh-Routed-Deferred-Settlement-System) | Routes payments through a simulated mesh network and records each settlement once, even when multiple bridges upload it concurrently. | Java, Spring Boot, PostgreSQL, Redis |
+| [HoldMySeat](https://github.com/Sangramjeet-Kumar/HoldMySeat---Concurrency-Safe-Movie-Ticket-Booking) | Movie ticket booking with atomic seat claims, expiring holds, live seat updates, and idempotent checkout. | MongoDB, Express, React, Node.js |
+
+## About the site
+
+A fixed WebGL backdrop changes scenes as you scroll. An exploded processor introduces the technical skills, each featured project gets its own scene, and two ID badges on woven lanyards trade places as you move between the internships. The layout adapts to desktop and mobile screens, and rendering pauses when the tab is hidden.
+
+The site uses HTML, CSS, and JavaScript with Three.js for the 3D scenes. The scroll timeline lives in [`scenes.js`](scenes.js), the project and badge models in [`projects.js`](projects.js) and [`badges.js`](badges.js), and the project descriptions and skills in [`profile.js`](profile.js). The bundled Three.js files are distributed under the [MIT license](vendor/LICENSE).
