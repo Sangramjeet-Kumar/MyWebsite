@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0c0e">
+  <meta name="description" content="Sangramjeet Kumar, final-year B.Tech IT student seeking Software Engineer roles and available immediately for internships. Explore projects, skills and resume.">
+  <meta property="og:title" content="Sangramjeet Kumar · Software Engineering">
+  <meta property="og:description" content="Software engineering projects, technical skills, and resume.">
+  <title>Sangramjeet Kumar · Software Engineering</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/instrument.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 .8a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2.16c-3.2.69-3.88-1.36-3.88-1.36-.52-1.33-1.27-1.68-1.27-1.68-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.95.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a10.93 10.93 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.12 3.04.73.81 1.18 1.84 1.18 3.09 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.16c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .8Z"/>
+    </symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24">
+      <path fill="currentColor" fill-rule="evenodd" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2ZM4.3 9.2v10.5h3.25V9.2ZM5.93 4a1.9 1.9 0 1 0 0 3.8 1.9 1.9 0 1 0 0-3.8Zm4 5.2v10.5h3.26v-5.2c0-1.37.26-2.7 1.96-2.7 1.68 0 1.7 1.57 1.7 2.79v5.11h3.26v-5.76c0-2.83-.6-5-3.91-5-1.6 0-2.67.87-3.1 1.7V9.2Z"/>
+    </symbol>
+    <symbol id="instagram" viewBox="0 0 24 24">
+      <g stroke="currentColor" stroke-width="2.1" fill="none">
+        <rect x="2" y="2" width="20" height="20" rx="6"/>
+        <circle cx="12" cy="12" r="4.7"/>
+      </g>
+      <circle cx="18" cy="6" r="1.35" fill="currentColor"/>
+    </symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="world" aria-hidden="true"><canvas id="world"></canvas></div>
+  <div class="world-shade" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <button class="menu-toggle" type="button" popovertarget="navigation"><span aria-hidden="true"></span>Menu</button>
+      <nav class="navigation" id="navigation" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#resume">Resume</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-social" href="https://github.com/Sangramjeet-Kumar" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg aria-hidden="true"><use href="#github"/></svg><span>GitHub <b aria-hidden="true">↗</b></span>
+        </a>
+        <a class="header-social" href="https://www.linkedin.com/in/sangramjeet-kumar/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg aria-hidden="true"><use href="#linkedin"/></svg><span>LinkedIn <b aria-hidden="true">↗</b></span>
+        </a>
+        <button class="contact-button" type="button" popovertarget="contact">
+          Contact me
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+            <path d="M21 3 14 21l-3.6-7.4L3 10zM10.4 13.6 21 3"/>
+          </svg>
+        </button>
+        <div id="contact" popover aria-label="Contact Sangramjeet">
+          <a class="email" href="mailto:ksangramjeet@gmail.com">ksangramjeet@gmail.com <span aria-hidden="true">↗</span></a>
+          <div class="contact-options">
+            <button type="button" id="copy-email" aria-live="polite">Copy email</button>
+            <a href="https://www.linkedin.com/in/sangramjeet-kumar/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <section class="chapter hero" id="home" data-stage="processor" aria-labelledby="hero-title">
+      <div class="shell">
+        <div class="chapter-copy">
+          <p class="eyebrow">Software engineering</p>
+          <h1 id="hero-title">Sangramjeet<br><em>Kumar.</em></h1>
+          <p class="intro">Final-year B.Tech IT student with a solid foundation in software engineering, data structures and object-oriented design. Enjoy building practical, reliable software and applying AI where it adds value. Available to start immediately for internships and seeking Software Engineer roles.</p>
+          <div class="actions">
+            <a class="text-action" href="#projects">Explore projects <span aria-hidden="true">↓</span></a>
+            <a class="muted-action" href="#resume">Resume <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#skills">Scroll to explore <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="chapter skill-chapter" id="skills" data-stage="skills" aria-labelledby="skills-title">
+      <div class="shell">
+        <div class="chapter-copy">
+          <h2 id="skills-title">Technical<br><em>skills.</em></h2>
+          <div class="skills-list" id="skills-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" aria-label="Selected projects">
+      <div id="featured-projects"></div>
+      <section class="chapter archive" id="archive" data-stage="archive" aria-labelledby="archive-title">
+        <div class="shell">
+          <div class="chapter-copy">
+            <h2 id="archive-title">More on <em>GitHub.</em></h2>
+            <ul id="archive-list" class="archive-list"></ul>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section class="chapter experience-chapter" id="experience" data-stage="experience" aria-labelledby="experience-title">
+      <div class="shell">
+        <div class="chapter-copy">
+          <h2 id="experience-title">Experience<em>.</em></h2>
+          <article class="position">
+            <p class="position-meta">Jul 2026 – Aug 2026 <span>Remote</span></p>
+            <h3>FlyRank AI</h3>
+            <p class="role">Backend AI Engineer Intern (Project-based assignment)</p>
+            <ul>
+              <li>Designed API contracts and structured response schemas for LLM-powered workflows, defining interfaces for retrieval and tool execution.</li>
+              <li>Built retrieval-backed AI agent workflows with tool calling and evaluation harnesses to assess output reliability.</li>
+            </ul>
+          </article>
+          <article class="position">
+            <p class="position-meta">Jun 2026 – Jul 2026 <span>Remote</span></p>
+            <h3>Indian Institute of Technology Jammu</h3>
+            <p class="role">Summer Intern – AI, LLMs, GenAI, Automation &amp; AI Agents</p>
+            <ul>
+              <li>Developed NLP and generative AI prototypes, applying prompt engineering to text-processing tasks through mentored, hands-on projects.</li>
+              <li>Built multi-step AI agent and automation workflows using n8n and CrewAI.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="chapter resume-chapter" id="resume" data-stage="resume" aria-labelledby="resume-title">
+      <div class="shell">
+        <div class="chapter-copy">
+          <h2 id="resume-title">Resume<em>.</em></h2>
+          <div class="education">
+            <p class="eyebrow">Education</p>
+            <h3>IIIT Vadodara</h3>
+            <p>B.Tech, Information Technology</p>
+            <p>Expected May 2027</p>
+          </div>
+          <div class="actions">
+            <a class="text-action" href="assets/Sangramjeet_Kumar_Resume.pdf" target="_blank" rel="noopener">Open resume <span aria-hidden="true">↗</span></a>
+            <a class="muted-action" href="assets/Sangramjeet_Kumar_Resume.pdf" download>Download PDF <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a href="#home" class="footer-name">Sangramjeet <em>Kumar.</em></a>
+      <a class="footer-contact" href="mailto:ksangramjeet@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+      <nav class="footer-links" aria-label="Social profiles">
+        <a href="https://github.com/Sangramjeet-Kumar" aria-label="GitHub" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#github"/></svg></a>
+        <a href="https://www.linkedin.com/in/sangramjeet-kumar/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#linkedin"/></svg></a>
+        <a href="https://www.instagram.com/sangramjeet_kumar/" aria-label="Instagram" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#instagram"/></svg></a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
